@@ -1,0 +1,192 @@
+[
+{
+  "model": "accounts.user",
+  "pk": 1,
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$RZZNcarlGCITKKVinUQWh5$238wtw4Xtw5aqgINEurh1qwZQvddtQkzwu6fDmjBBbU=",
+    "last_login": null,
+    "is_superuser": true,
+    "is_staff": true,
+    "is_active": true,
+    "date_joined": "2026-12-09T04:55:35.996Z",
+    "username": "Nandhana",
+    "email": "nandhana@gmail.com",
+    "phone": "",
+    "role": "admin",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "accounts.user",
+  "pk": 2,
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$JIsBn9f9PChwNYL7tuwlxn$sqeC4XxosPXyddUAYAurWL99UovI50PcFns9RFFMDiQ=",
+    "last_login": null,
+    "is_superuser": false,
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-12-09T05:59:53.868Z",
+    "username": "Narmadha",
+    "email": "narmi@gmail.com",
+    "phone": "9876543211",
+    "role": "user",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "accounts.user",
+  "pk": 3,
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$PlJCaOS2JnwDApLz5R8xZJ$MuTGPveqyHYIJk6mC6/VbfuvM59+ROHeJ2xTOs0SGgg=",
+    "last_login": null,
+    "is_superuser": false,
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-12-09T10:50:45.577Z",
+    "username": "Navya",
+    "email": "navya@gmail.com",
+    "phone": "5678432390",
+    "role": "user",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "complaints.category",
+  "pk": 1,
+  "fields": {
+    "category_name": "Infrastructure",
+    "description": "Buildings, roads, furniture and maintenance"
+  }
+},
+{
+  "model": "complaints.category",
+  "pk": 2,
+  "fields": {
+    "category_name": "Electricity",
+    "description": "Power cuts, wiring and lighting"
+  }
+},
+{
+  "model": "complaints.category",
+  "pk": 3,
+  "fields": {
+    "category_name": "Water Supply",
+    "description": "Water availability, leakage and quality"
+  }
+},
+{
+  "model": "complaints.category",
+  "pk": 4,
+  "fields": {
+    "category_name": "Internet / IT",
+    "description": "Network, software and computer problems"
+  }
+},
+{
+  "model": "complaints.category",
+  "pk": 5,
+  "fields": {
+    "category_name": "Cleanliness",
+    "description": "Sanitation and waste management"
+  }
+},
+{
+  "model": "complaints.category",
+  "pk": 6,
+  "fields": {
+    "category_name": "Staff / Service",
+    "description": "Behaviour or quality of service"
+  }
+},
+{
+  "model": "complaints.category",
+  "pk": 7,
+  "fields": {
+    "category_name": "Other",
+    "description": "Anything that does not fit the above"
+  }
+},
+{
+  "model": "complaints.complaint",
+  "pk": 1,
+  "fields": {
+    "user": 2,
+    "category": 5,
+    "title": "Toilet Cleaning Regrading",
+    "description": "The toilet is very dirty and lack of dustbin.",
+    "complaint_date": "2026-12-09",
+    "attachment": "",
+    "status": "resolved",
+    "admin_remarks": "",
+    "created_at": "2026-12-09T06:05:14.985Z",
+    "updated_at": "2026-12-09T10:39:49.531Z"
+  }
+},
+{
+  "model": "complaints.complaint",
+  "pk": 2,
+  "fields": {
+    "user": 2,
+    "category": 4,
+    "title": "Internet connection regarding",
+    "description": "The internet connection in our office is too slow",
+    "complaint_date": "2026-12-09",
+    "attachment": "",
+    "status": "submitted",
+    "admin_remarks": "",
+    "created_at": "2026-12-09T10:37:49.720Z",
+    "updated_at": "2026-12-09T10:37:49.720Z"
+  }
+},
+{
+  "model": "complaints.complainthistory",
+  "pk": 1,
+  "fields": {
+    "complaint": 1,
+    "updated_by": null,
+    "old_status": "",
+    "new_status": "submitted",
+    "remarks": "",
+    "updated_at": "2026-12-09T06:05:15.001Z"
+  }
+},
+{
+  "model": "complaints.complainthistory",
+  "pk": 2,
+  "fields": {
+    "complaint": 1,
+    "updated_by": 1,
+    "old_status": "submitted",
+    "new_status": "in_progress",
+    "remarks": "We are currently focusing on this ... rectify it soon",
+    "updated_at": "2026-12-09T06:17:52.011Z"
+  }
+},
+{
+  "model": "complaints.complainthistory",
+  "pk": 3,
+  "fields": {
+    "complaint": 2,
+    "updated_by": null,
+    "old_status": "",
+    "new_status": "submitted",
+    "remarks": "",
+    "updated_at": "2026-12-09T10:37:49.725Z"
+  }
+},
+{
+  "model": "complaints.complainthistory",
+  "pk": 4,
+  "fields": {
+    "complaint": 1,
+    "updated_by": 1,
+    "old_status": "in_progress",
+    "new_status": "resolved",
+    "remarks": "",
+    "updated_at": "2026-12-09T10:39:49.535Z"
+  }
+}
+]
